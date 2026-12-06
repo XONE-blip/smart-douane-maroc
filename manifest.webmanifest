@@ -1,0 +1,9 @@
+{
+  "name": "Smart Douane Maroc",
+  "short_name": "Smart Douane",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f7f5",
+  "theme_color": "#b32635",
+  "description": "Application éducative trilingue sur les régimes douaniers marocains"
+}
